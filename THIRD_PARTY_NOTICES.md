@@ -1,46 +1,31 @@
 # 第三方开源软件、地图与开放数据声明
 
-《漂流的中原》使用下列开源软件与开放数据。此清单用于说明主要依赖及其上游许可，不替代各上游项目随版本发布的完整许可证文本。依赖的精确版本以 `package-lock.json` 与 `requirements.txt` 为准。
+《漂流的中原》公开静态演示分发压缩后的浏览器代码、203条真实开放馆藏数据快照和43张允许再分发的本地缩略图。浏览器运行时与构建工具的完整上游许可证正文和 NOTICE 保存在 `third_party_licenses/npm/`。
 
-## 前端与工程依赖
+## 浏览器运行时
 
-| 项目 | 主要用途 | 上游许可 |
-| --- | --- | --- |
-| React、React DOM、React Router | Web 界面与路由 | MIT |
-| Apache ECharts | 数据图表 | Apache License 2.0 |
-| Lucide | 界面图标 | ISC |
-| Vite | 前端构建 | MIT |
-| TypeScript | 类型检查与编译 | Apache License 2.0 |
-| Vitest、Testing Library、jsdom | 前端自动化测试 | MIT |
-| Playwright | 端到端浏览器测试 | Apache License 2.0 |
+| 项目 | 版本 | 用途 | 上游许可 |
+| --- | --- | --- | --- |
+| React、React DOM | 18.3.1 | Web界面 | MIT |
+| React Router、`@remix-run/router` | 6.30.4 / 1.23.3 | Hash路由 | MIT |
+| Apache ECharts、zrender | 6.1.0 | 数据图表 | Apache-2.0 / BSD-3-Clause |
+| Lucide React | 0.468.0 | 界面图标 | ISC |
+| Scheduler、tslib、js-tokens、loose-envify | 随许可证索引列明 | 运行时支撑 | MIT / 0BSD |
 
-## 后端与数据处理依赖
-
-| 项目 | 主要用途 | 上游许可 |
-| --- | --- | --- |
-| FastAPI、Pydantic | API 与数据校验 | MIT |
-| Starlette、Uvicorn | ASGI Web 服务 | BSD 3-Clause |
-| pandas | 表格数据处理 | BSD 3-Clause |
-| Apache Arrow / pyarrow | Parquet 数据导出 | Apache License 2.0 |
-| Pillow | 截图缩略图与联系表生成 | HPND |
-| Requests | HTTP 客户端 | Apache License 2.0 |
-| HTTPX2 | API 测试客户端 | BSD 3-Clause |
-| PyYAML | 配置读取 | MIT |
-| Beautiful Soup | 开放页面解析 | MIT |
-| pytest | Python 自动化测试 | MIT |
+Vite、TypeScript、Vitest、Playwright与测试工具的许可证正文也随目录保留，用于说明当前静态构建的生成与验证工具链；这些工程工具本身不作为浏览器运行时执行。
 
 ## 地图底图数据
 
-离线世界陆地图形由 Natural Earth `ne_110m_land` 数据生成。Natural Earth 数据属于公共领域：<https://www.naturalearthdata.com/about/terms-of-use/>。
+离线世界陆地图形由 Natural Earth `ne_110m_land` 数据生成。Natural Earth 数据属于公共领域，项目保留“Made with Natural Earth”署名：<https://www.naturalearthdata.com/about/terms-of-use/>。
 
-若数据处理脚本查询 OpenStreetMap/Overpass，OpenStreetMap 数据适用 Open Data Commons Open Database License（ODbL）：<https://www.openstreetmap.org/copyright>。作品不得据此改变 OpenStreetMap 的署名与许可要求。
+终版静态演示不请求OpenStreetMap标准瓦片，也不依赖Overpass实时响应。
 
-## 博物馆与知识数据
+## 馆藏元数据与图像
 
-作品归集 The Metropolitan Museum of Art、Smithsonian Open Access、Art Institute of Chicago、Wikidata 等来源的开放元数据。各条文物记录保留来源机构、原始记录链接、抓取时间及权利字段。
+作品归集 The Metropolitan Museum of Art、Smithsonian Open Access 与 Art Institute of Chicago 的开放馆藏记录。每条记录保留来源机构、对象ID、原始链接、抓取时间和权利字段。
 
-开放元数据许可不自动等于每张文物图片均可再分发。图片能否在离线包中保存，必须以原始记录的图片权利声明为准；版权不明、受限或不可再分发的图片只保留文字占位与原始来源链接。Wikidata 结构化数据依据 CC0 发布；Wikimedia Commons 图片仍以各文件页许可为准。
+开放元数据许可不自动等于每张图像均可再分发。随站发布的43张本地缩略图只对应明确标记为公共领域且允许再分发的记录；4条受限图像不进入本地缩略图目录。具体使用条件始终以馆藏机构原始记录及最新政策为准。
 
 ## 作品自身许可
 
-项目自身代码与文档的授权见根目录 `LICENSE`。第三方商标、馆藏记录、图片及数据不因被本项目引用而转为项目自身版权。
+作品自身代码与文档授权见根目录 `LICENSE`。第三方商标、馆藏记录、图片和数据不因被本项目引用而转为作品自身版权。
