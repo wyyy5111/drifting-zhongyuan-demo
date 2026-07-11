@@ -1,0 +1,314 @@
+{
+  "summary": {
+    "total": 203,
+    "core": 28,
+    "candidate": 126,
+    "excluded": 49,
+    "institutions": 3,
+    "countries": 1,
+    "with_images": 203,
+    "without_images": 0,
+    "with_local_images": 43,
+    "explicit_location": 6,
+    "descriptive_location": 22,
+    "cultural_association": 126,
+    "with_rights_fields": 203,
+    "image_rights_known": 203,
+    "public_domain_images": 199,
+    "redistributable_images": 199,
+    "possible_duplicate_records": 28,
+    "possible_duplicate_groups": 13
+  },
+  "sources": {
+    "aic": 35,
+    "met": 88,
+    "smithsonian": 80
+  },
+  "source_status": {
+    "aic": {
+      "core": 19,
+      "excluded": 16
+    },
+    "met": {
+      "core": 4,
+      "candidate": 77,
+      "excluded": 7
+    },
+    "smithsonian": {
+      "core": 5,
+      "candidate": 49,
+      "excluded": 26
+    }
+  },
+  "levels": {
+    "high": 6,
+    "medium-high": 22,
+    "medium": 126,
+    "low": 49
+  },
+  "record_status": {
+    "core": 28,
+    "candidate": 126,
+    "excluded": 49
+  },
+  "association_type": {
+    "explicit_place": 6,
+    "descriptive_place": 22,
+    "cultural_association": 126,
+    "generic_context": 41,
+    "excluded": 8
+  },
+  "location_precision": {
+    "city": 9,
+    "province": 19,
+    "unknown": 175
+  },
+  "dynasty": {
+    "Tang dynasty": 3,
+    "Jin dynasty (1115-1234)": 1,
+    "Song dynasty": 2,
+    "Early/mid 20th century": 1,
+    "ca. 600": 2,
+    "Late Shang dynasty, Anyang period": 2,
+    "Late Neolithic period": 1,
+    "Western Han dynasty": 3,
+    "Shang or Western Zhou dynasty, Anyang period": 1,
+    "Shang dynasty (ca. 1600–1046 BCE)": 1,
+    "Eastern Zhou dynasty": 2,
+    "Western Zhou dynasty": 1,
+    "Shang dynasty": 1,
+    "Eastern Han dynasty": 1,
+    "Han dynasty": 5,
+    "Tang dynasty (618–907)": 1
+  },
+  "category": {
+    "建筑与墓葬构件": 6,
+    "器皿与礼仪器": 8,
+    "其他/未详": 2,
+    "兵器": 3,
+    "玉石器": 3,
+    "书画与印刷品": 1,
+    "雕塑与造像": 4,
+    "碑刻与拓片": 1
+  },
+  "material": {
+    "陶": 11,
+    "铁;炻器": 2,
+    "炻器": 1,
+    "青铜/铜合金;铁;金银;木": 2,
+    "玉石": 4,
+    "青铜/铜合金": 3,
+    "纸绢/墨": 1,
+    "青铜/铜合金;金银": 1,
+    "陶;铅": 1,
+    "石": 2
+  },
+  "institutions_rank": {
+    "Art Institute of Chicago": 19,
+    "The Metropolitan Museum of Art": 4,
+    "National Museum of Asian Art": 5
+  },
+  "keywords": {
+    "Anyang": 5,
+    "Henan": 23,
+    "Lo-yang": 1,
+    "Honan": 3,
+    "Zhengzhou": 3,
+    "Tang dynasty": 48,
+    "sancai": 28,
+    "Zhou dynasty": 23,
+    "Western Zhou": 9,
+    "Northern Wei": 12,
+    "Eastern Zhou": 11,
+    "Warring States": 6,
+    "Han dynasty": 26,
+    "Shang dynasty": 6,
+    "bronze vessel": 2,
+    "Tang sancai": 1,
+    "Song dynasty": 2,
+    "Sui dynasty": 7,
+    "painting": 10,
+    "bronze": 19,
+    "Asian art": 26,
+    "器皿": 7,
+    "青铜": 19,
+    "China": 18,
+    "Chinese": 14,
+    "jade": 3,
+    "石器": 3,
+    "sculpture": 9,
+    "stone": 2,
+    "ceramics": 2,
+    "雕塑": 6,
+    "ceramic": 1,
+    "pottery": 1,
+    "vessel": 1,
+    "earthenware": 1
+  },
+  "network": {
+    "nodes": [
+      {
+        "id": "Tang dynasty",
+        "value": 48
+      },
+      {
+        "id": "sancai",
+        "value": 28
+      },
+      {
+        "id": "Han dynasty",
+        "value": 26
+      },
+      {
+        "id": "Asian art",
+        "value": 26
+      },
+      {
+        "id": "Henan",
+        "value": 23
+      },
+      {
+        "id": "Zhou dynasty",
+        "value": 23
+      },
+      {
+        "id": "bronze",
+        "value": 19
+      },
+      {
+        "id": "青铜",
+        "value": 19
+      },
+      {
+        "id": "China",
+        "value": 18
+      },
+      {
+        "id": "Chinese",
+        "value": 14
+      },
+      {
+        "id": "Northern Wei",
+        "value": 12
+      },
+      {
+        "id": "Eastern Zhou",
+        "value": 11
+      },
+      {
+        "id": "painting",
+        "value": 10
+      },
+      {
+        "id": "Western Zhou",
+        "value": 9
+      },
+      {
+        "id": "sculpture",
+        "value": 9
+      },
+      {
+        "id": "Sui dynasty",
+        "value": 7
+      },
+      {
+        "id": "器皿",
+        "value": 7
+      },
+      {
+        "id": "Warring States",
+        "value": 6
+      },
+      {
+        "id": "Shang dynasty",
+        "value": 6
+      },
+      {
+        "id": "雕塑",
+        "value": 6
+      },
+      {
+        "id": "Anyang",
+        "value": 5
+      },
+      {
+        "id": "Honan",
+        "value": 3
+      },
+      {
+        "id": "Zhengzhou",
+        "value": 3
+      },
+      {
+        "id": "jade",
+        "value": 3
+      },
+      {
+        "id": "石器",
+        "value": 3
+      },
+      {
+        "id": "bronze vessel",
+        "value": 2
+      },
+      {
+        "id": "Song dynasty",
+        "value": 2
+      },
+      {
+        "id": "stone",
+        "value": 2
+      },
+      {
+        "id": "ceramics",
+        "value": 2
+      },
+      {
+        "id": "Lo-yang",
+        "value": 1
+      },
+      {
+        "id": "Tang sancai",
+        "value": 1
+      },
+      {
+        "id": "ceramic",
+        "value": 1
+      },
+      {
+        "id": "pottery",
+        "value": 1
+      },
+      {
+        "id": "vessel",
+        "value": 1
+      },
+      {
+        "id": "earthenware",
+        "value": 1
+      }
+    ],
+    "edges": [
+      {
+        "source": "Anyang",
+        "target": "Henan",
+        "value": 2
+      },
+      {
+        "source": "Lo-yang",
+        "target": "Honan",
+        "value": 1
+      },
+      {
+        "source": "Zhengzhou",
+        "target": "Henan",
+        "value": 3
+      },
+      {
+        "source": "Anyang",
+        "target": "Honan",
+        "value": 1
+      }
+    ]
+  }
+}

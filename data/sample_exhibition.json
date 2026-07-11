@@ -1,0 +1,40 @@
+{
+  "title": "开放馆藏中的中原文化关联线索",
+  "subtitle": "基于6件可追溯记录的数字编辑样例",
+  "intro_100": "本专题选取6件开放馆藏记录，涉及Art Institute of Chicago、The Metropolitan Museum of Art。系统保留原始题名、年代、材质、来源链接与权利说明，并区分地点证据和文化关联。",
+  "preface": "本样例从可追溯的开放元数据出发，代表记录包括：Architectural Brick with Ogre Mask；罐 with Partridge-Feather Mottles；Lobed Dish；镜形明器；附鞘饰剑。记录之间的联系来自字段证据和可解释评分，不等同于共同出土地、真实运输过程或权属判断。地图连线仅表示文化关联地与当前馆藏机构之间的数字关联；省级地点保持省级精度，缺少明确地点字段的记录使用谨慎措辞并标为待进一步考证。",
+  "labels": [
+    "Architectural Brick with Ogre Mask。当前馆藏机构：Art Institute of Chicago；年代：Tang dynasty (A.D. 618–907), probably second half of 8th century；材质：Molded terracotta with traces of slip pigment。相关性说明：来源记录的明确地点字段出现Anyang / 安阳；地点精度为city。该分级表示元数据中的地点证据，不推断文物真实流转路径。",
+    "罐 with Partridge-Feather Mottles。当前馆藏机构：Art Institute of Chicago；年代：Jin dynasty (1115-1234)；材质：Stoneware with iron black glaze。相关性说明：来源记录的明确地点字段出现Henan / 河南；地点精度为province。该分级表示元数据中的地点证据，不推断文物真实流转路径。",
+    "Lobed Dish。当前馆藏机构：Art Institute of Chicago；年代：Song dynasty (960–1279)；材质：Stoneware with brown glaze。相关性说明：来源记录的明确地点字段出现Henan / 河南；地点精度为province。该分级表示元数据中的地点证据，不推断文物真实流转路径。",
+    "镜形明器。当前馆藏机构：Art Institute of Chicago；年代：Early/mid 20th century；材质：Earthenware with painted decoration。相关性说明：来源记录的明确地点字段出现Henan / 河南；地点精度为province。该分级表示元数据中的地点证据，不推断文物真实流转路径。",
+    "附鞘饰剑。当前馆藏机构：The Metropolitan Museum of Art；年代：ca. 600；材质：Iron, bronze, gold, silver, wood。相关性说明：来源记录的明确地点字段出现Henan / 河南；地点精度为province。该分级表示元数据中的地点证据，不推断文物真实流转路径。",
+    "附鞘饰剑。当前馆藏机构：The Metropolitan Museum of Art；年代：ca. 600；材质：Iron, bronze, gold, silver, wood。相关性说明：来源记录的明确地点字段出现Henan / 河南；地点精度为province。该分级表示元数据中的地点证据，不推断文物真实流转路径。"
+  ],
+  "web_sections": [
+    "范围与记录",
+    "当前馆藏机构",
+    "年代与材质",
+    "单件记录",
+    "来源与权利说明"
+  ],
+  "catalog_toc": [
+    "序：开放数据与数字编辑",
+    "一、记录选择",
+    "二、证据分级",
+    "三、单件展签",
+    "附录：来源与权利"
+  ],
+  "video_script_60s": "开场：海外博物馆开放馆藏中，分散的中原文化线索如何重新变得可检索、可阅读？本专题选取6件真实记录，展示当前馆藏机构、来源链接、年代、材质与权利状态。地图连线仅表示文化关联地与当前馆藏机构之间的数字关联，不代表真实流转路线。系统只依据所选记录实际出现的地点和文化词进行相关性分级。数字编辑的价值不在替代鉴定，而在让叙事能够回到数据和来源。",
+  "source_note": "Art Institute of Chicago：https://www.artic.edu/artworks/103303；Art Institute of Chicago：https://www.artic.edu/artworks/46159；Art Institute of Chicago：https://www.artic.edu/artworks/22543；Art Institute of Chicago：https://www.artic.edu/artworks/75561；The Metropolitan Museum of Art：https://www.metmuseum.org/art/collection/search/23351；The Metropolitan Museum of Art：https://www.metmuseum.org/art/collection/search/23352",
+  "rights_note": "Architectural Brick with Ogre Mask：Public Domain；罐 with Partridge-Feather Mottles：Public Domain；Lobed Dish：Public Domain；镜形明器：Not marked public domain; reuse is restricted pending source terms；附鞘饰剑：Public Domain (The Met Open Access)；附鞘饰剑：Public Domain (The Met Open Access)",
+  "caution_note": "本样例为规则辅助生成，具体信息以馆藏机构原始记录及专业研究为准。",
+  "preface_300": "本样例从可追溯的开放元数据出发，代表记录包括：Architectural Brick with Ogre Mask；罐 with Partridge-Feather Mottles；Lobed Dish；镜形明器；附鞘饰剑。记录之间的联系来自字段证据和可解释评分，不等同于共同出土地、真实运输过程或权属判断。地图连线仅表示文化关联地与当前馆藏机构之间的数字关联；省级地点保持省级精度，缺少明确地点字段的记录使用谨慎措辞并标为待进一步考证。",
+  "fact_guard_ok": true,
+  "fact_guard_violations": [],
+  "fact_guard_risk_counts": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  }
+}

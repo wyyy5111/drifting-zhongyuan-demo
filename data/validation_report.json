@@ -1,0 +1,34 @@
+{
+  "total": 203,
+  "core": 28,
+  "candidate": 126,
+  "excluded": 49,
+  "sources": {
+    "aic": 35,
+    "met": 88,
+    "smithsonian": 80
+  },
+  "association_types": {
+    "explicit_place": 6,
+    "descriptive_place": 22,
+    "cultural_association": 126,
+    "generic_context": 41,
+    "excluded": 8
+  },
+  "image_rights_status": {
+    "public_domain": 199,
+    "restricted": 4
+  },
+  "with_images": 203,
+  "without_images": 0,
+  "explicit_location": 6,
+  "descriptive_location": 22,
+  "cultural_association": 126,
+  "with_rights_fields": 203,
+  "possible_duplicate_records": 28,
+  "possible_duplicate_groups": 13,
+  "retained_near_duplicate_records": 15,
+  "fact_guard_ok": true,
+  "issue_count": 0,
+  "issues": []
+}
