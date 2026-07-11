@@ -22,6 +22,7 @@
 | Starlette、Uvicorn | ASGI Web 服务 | BSD 3-Clause |
 | pandas | 表格数据处理 | BSD 3-Clause |
 | Apache Arrow / pyarrow | Parquet 数据导出 | Apache License 2.0 |
+| Pillow | 截图缩略图与联系表生成 | HPND |
 | Requests | HTTP 客户端 | Apache License 2.0 |
 | HTTPX2 | API 测试客户端 | BSD 3-Clause |
 | PyYAML | 配置读取 | MIT |
